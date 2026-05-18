@@ -28,6 +28,7 @@ public class BaseRestTest {
                 .when().get("pet/findByStatus?status=available")
                 .then().body("name", hasItem("test"))
                 .spec(getResponseSpec());
+        //hiss
     }
 
 
